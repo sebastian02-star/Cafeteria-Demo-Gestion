@@ -1,0 +1,137 @@
+.cw-text-espresso {
+  color: #3a2314;
+}
+
+.cw-text-canela {
+  color: #a85627;
+}
+
+.cw-text-muted {
+  color: #6e5849;
+}
+
+.cw-panel,
+.cw-hero-card,
+.cw-item-card {
+  background-color: #fffdfa;
+  border: 1px solid #eadfd3;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(58, 35, 20, 0.05);
+}
+
+.cw-hero-card {
+  background: linear-gradient(135deg, #fffdfa 0%, #f9f1e7 100%);
+}
+
+.cw-pill-canela {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 999px;
+  color: #8c4319;
+  background-color: #f6e3d4;
+}
+
+.cw-pill-arena {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 999px;
+  color: #4a3121;
+  background-color: #f2e8dc;
+}
+
+.cw-btn-primary {
+  background-color: #8c4319;
+  border-color: #8c4319;
+  color: #ffffff;
+}
+
+.cw-btn-primary:hover,
+.cw-btn-primary:focus {
+  background-color: #6f3311;
+  border-color: #6f3311;
+  color: #ffffff;
+}
+
+.cw-btn-accent {
+  background-color: #a85627;
+  border-color: #a85627;
+  color: #ffffff;
+}
+
+.cw-btn-accent:hover,
+.cw-btn-accent:focus {
+  background-color: #8c4319;
+  border-color: #8c4319;
+  color: #ffffff;
+}
+
+.cw-btn-soft {
+  background-color: #f4ebe0;
+  border-color: #e2d3c2;
+  color: #3a2314;
+}
+
+.cw-btn-soft:hover,
+.cw-btn-soft:focus {
+  background-color: #e8dac9;
+  border-color: #d5c1aa;
+  color: #3a2314;
+}
+
+.cw-input {
+  background-color: #ffffff;
+  border-color: #dccbb8;
+  color: #3a2314;
+}
+
+.cw-input:focus {
+  border-color: #a85627;
+  box-shadow: 0 0 0 0.2rem rgba(168, 86, 39, 0.16);
+}
+
+.cw-empty-box {
+  background-color: #fbf7f2;
+  border: 1px dashed #d9c7b2;
+  border-radius: 12px;
+}
+
+/* Modal */
+.cw-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: rgba(34, 20, 11, 0.55);
+  backdrop-filter: blur(2px);
+}
+
+.cw-modal-panel {
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: #fffdfa;
+  border: 1px solid #e6d8c8;
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(34, 20, 11, 0.24);
+}
+
+.cw-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 1.35rem;
+  border-bottom: 1px solid #efe4d8;
+}
+
+.cw-modal-body {
+  padding: 1.25rem 1.35rem;
+}

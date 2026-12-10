@@ -1,0 +1,45 @@
+.cw-venta-backdrop {
+  background-color: rgba(26, 18, 13, 0.55);
+  backdrop-filter: blur(2px);
+}
+
+.cw-venta-modal-card {
+  background-color: var(--cw-surface, #fffdfb);
+  color: var(--cw-ink, #231710);
+  border: 1px solid var(--cw-crema, #e6d5c3);
+  overflow: hidden;
+}
+
+.cw-venta-modal-header-espresso {
+  background-color: var(--cw-espresso, #3b2314);
+  color: #fffdfb;
+  border-bottom: 1px solid rgba(255, 253, 251, 0.12);
+}
+
+.cw-venta-modal-header-danger {
+  background-color: #8f2d22;
+  color: #fffdfb;
+}
+
+.cw-venta-btn-cancel {
+  background-color: var(--cw-crema, #e6d5c3);
+  color: var(--cw-ink, #231710);
+  border: 1px solid #d5be9f;
+}
+
+.cw-venta-btn-cancel:hover {
+  background-color: #dcc5a9;
+  color: var(--cw-ink, #231710);
+}
+
+.cw-venta-btn-confirm-danger {
+  background-color: var(--cw-canela, #9c5a2b);
+  border-color: var(--cw-canela, #9c5a2b);
+  color: #fffdfb;
+}
+
+.cw-venta-btn-confirm-danger:hover {
+  background-color: #7f461f;
+  border-color: #7f461f;
+  color: #fffdfb;
+}

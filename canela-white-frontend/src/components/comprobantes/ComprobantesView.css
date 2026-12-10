@@ -1,0 +1,90 @@
+.comprobantes-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.comprobantes-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.comprobantes-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.comprobantes-subtitle {
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.comprobantes-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.comprobante-hoja {
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  padding: 0.9rem;
+}
+
+.comprobante-hoja.formato-ticketera {
+  max-width: 300px;
+  margin: 0 auto;
+  font-family: monospace;
+}
+
+.comprobante-hoja.formato-a4 {
+  width: 100%;
+  border-style: solid;
+}
+
+.comprobante-hoja-titulo {
+  font-weight: 700;
+  text-align: center;
+}
+
+.comprobante-hoja-numero {
+  font-size: 0.85rem;
+  text-align: center;
+  color: #4b5563;
+}
+
+.solo-impresion {
+  display: none;
+}
+
+@media print {
+  .no-print,
+  nav,
+  header {
+    display: none !important;
+  }
+
+  .solo-impresion {
+    display: block !important;
+  }
+
+  .comprobante-hoja.formato-ticketera {
+    max-width: 80mm;
+    width: 80mm;
+    border: none;
+    padding: 0;
+  }
+
+  .comprobante-hoja.formato-a4 {
+    max-width: 100%;
+    width: 100%;
+    border: none;
+    padding: 0;
+  }
+}

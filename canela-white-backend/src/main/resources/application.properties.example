@@ -1,0 +1,16 @@
+spring.application.name=canela-white-backend
+server.port=${PORT:8080}
+
+# ---------- Base de datos (PostgreSQL) ----------
+# Local: jdbc:postgresql://localhost:5432/canela_white
+# Nube (ej. Supabase): jdbc:postgresql://<HOST>:5432/postgres?sslmode=require
+spring.datasource.url=${DB_URL:jdbc:postgresql://localhost:5432/canela_white}
+spring.datasource.username=${DB_USERNAME:tu_usuario_bd}
+spring.datasource.password=${DB_PASSWORD:CAMBIA_ESTA_CLAVE}
+
+# ---------- JWT (usa una clave Base64 de >= 32 bytes) ----------
+app.jwt.secret=${JWT_SECRET:CAMBIA_ESTE_SECRETO_JWT_BASE64_32_BYTES_MIN}
+app.jwt.expiration-minutes=${JWT_EXPIRATION_MINUTES:480}
+
+# ---------- CORS ----------
+app.cors.allowed-origin=${CORS_ALLOWED_ORIGIN:http://localhost:5173}

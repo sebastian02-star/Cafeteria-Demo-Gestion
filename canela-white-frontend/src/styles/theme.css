@@ -1,0 +1,272 @@
+:root {
+  --cw-espresso: #694e37;
+  --cw-canela: #a45c36;
+  --cw-mocha: #a5856e;
+  --cw-arena: #b9a078;
+  --cw-crema: #d6baa4;
+  --cw-bg-page: #f6efe9;
+  --cw-surface: #fffdfb;
+  --cw-surface-soft: #fbf6f1;
+  --cw-ink: #3a291c;
+  --cw-muted: #755f4f;
+  --cw-border: rgba(165, 133, 110, 0.28);
+}
+
+body.cw-theme {
+  background-color: var(--cw-bg-page);
+  color: var(--cw-ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: rgba(164, 92, 54, 0.18);
+}
+
+/* Superficies y banners compartidos */
+.cw-surface {
+  background-color: var(--cw-surface);
+  border-color: var(--cw-border) !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cw-surface:hover {
+  border-color: rgba(164, 92, 54, 0.42) !important;
+  box-shadow: 0 0.5rem 1.35rem rgba(105, 78, 55, 0.08) !important;
+}
+
+.cw-surface-soft {
+  background-color: var(--cw-surface-soft);
+  border-color: var(--cw-border) !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.cw-surface-soft:hover {
+  background-color: #f6ede4;
+  border-color: rgba(164, 92, 54, 0.35) !important;
+}
+
+.cw-cream-banner {
+  background: linear-gradient(120deg, rgba(214, 186, 164, 0.48), rgba(185, 160, 120, 0.28));
+  border: 1px solid var(--cw-border);
+  color: var(--cw-ink);
+  transition: box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.cw-cream-banner:hover {
+  border-color: rgba(164, 92, 54, 0.4);
+  box-shadow: 0 0.65rem 1.5rem rgba(105, 78, 55, 0.1);
+}
+
+/* Badges Tonos Tierra */
+.cw-sand-badge {
+  background-color: rgba(185, 160, 120, 0.26);
+  color: var(--cw-espresso);
+  border: 1px solid rgba(105, 78, 55, 0.2);
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.cw-sand-badge:hover {
+  background-color: rgba(185, 160, 120, 0.42);
+  transform: translateY(-1px);
+}
+
+.cw-canela-badge {
+  background-color: rgba(164, 92, 54, 0.14);
+  color: var(--cw-canela);
+  border: 1px solid rgba(164, 92, 54, 0.28);
+  transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.cw-canela-badge:hover {
+  background-color: rgba(164, 92, 54, 0.24);
+  transform: translateY(-1px);
+}
+
+/* Botones globales */
+.btn-cw-primary,
+.btn-cw-accent,
+.btn-cw-outline {
+  transition: transform 0.15s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.btn-cw-primary:active,
+.btn-cw-accent:active,
+.btn-cw-outline:active {
+  transform: scale(0.98);
+}
+
+.btn-cw-primary {
+  background-color: var(--cw-espresso);
+  border-color: var(--cw-espresso);
+  color: #fffdfb;
+}
+
+.btn-cw-primary:hover,
+.btn-cw-primary:focus {
+  background-color: var(--cw-canela);
+  border-color: var(--cw-canela);
+  color: #fffdfb;
+  transform: translateY(-1px);
+  box-shadow: 0 0.35rem 0.9rem rgba(164, 92, 54, 0.28);
+}
+
+.btn-cw-accent {
+  background-color: var(--cw-canela);
+  border-color: var(--cw-canela);
+  color: #fffdfb;
+}
+
+.btn-cw-accent:hover,
+.btn-cw-accent:focus {
+  background-color: var(--cw-espresso);
+  border-color: var(--cw-espresso);
+  color: #fffdfb;
+  transform: translateY(-1px);
+  box-shadow: 0 0.35rem 0.9rem rgba(105, 78, 55, 0.28);
+}
+
+.btn-cw-outline {
+  background-color: transparent;
+  border-color: var(--cw-mocha);
+  color: var(--cw-espresso);
+}
+
+.btn-cw-outline:hover,
+.btn-cw-outline:focus {
+  background-color: rgba(164, 92, 54, 0.14);
+  border-color: var(--cw-canela);
+  color: var(--cw-ink);
+  transform: translateY(-1px);
+  box-shadow: 0 0.25rem 0.65rem rgba(105, 78, 55, 0.12);
+}
+
+/* Utilidades de color y bordes */
+.cw-text-espresso {
+  color: var(--cw-espresso);
+}
+
+.cw-text-canela {
+  color: var(--cw-canela);
+}
+
+.cw-text-muted {
+  color: var(--cw-muted);
+}
+
+.cw-rounded-xl {
+  border-radius: 1rem;
+}
+
+/* Navegación y menú hamburguesa */
+.cw-nav-pill {
+  border-radius: 0.75rem;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.15s ease;
+}
+
+.cw-nav-pill:hover:not(.active) {
+  background-color: rgba(214, 186, 164, 0.18) !important;
+  color: #fffdfb !important;
+  transform: translateY(-1px);
+}
+
+.cw-nav-pill.active {
+  background-color: var(--cw-canela) !important;
+  color: #fffdfb !important;
+  box-shadow: 0 0.25rem 0.65rem rgba(0, 0, 0, 0.16);
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(214, 186, 164, 0.35);
+}
+
+/* Filas de tabla y controles de formulario */
+.table-hover tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(214, 186, 164, 0.22);
+}
+
+.form-control,
+.form-select {
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.form-control:hover,
+.form-select:hover {
+  border-color: var(--cw-mocha);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--cw-canela);
+  box-shadow: 0 0 0 0.2rem rgba(164, 92, 54, 0.16);
+}
+
+/* Ventana emergente (Modal) compartida */
+.cw-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1060;
+  background: rgba(58, 41, 28, 0.52);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.cw-modal-panel {
+  width: 100%;
+  max-width: 520px;
+  background: var(--cw-surface);
+  border: 1px solid var(--cw-border);
+  border-radius: 1rem;
+  box-shadow: 0 1.25rem 3rem rgba(58, 41, 28, 0.24);
+  overflow: hidden;
+  animation: cwModalIn 0.18s ease-out;
+}
+
+.cw-modal-header {
+  background-color: var(--cw-surface-soft);
+  border-bottom: 1px solid var(--cw-border);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.cw-modal-body {
+  padding: 1.25rem;
+}
+
+@keyframes cwModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Responsividad y accesibilidad táctil en pantallas pequeñas */
+@media (max-width: 576px) {
+  .btn,
+  .form-control,
+  .form-select,
+  .nav-link {
+    min-height: 40px;
+  }
+
+  .cw-modal-backdrop {
+    padding: 0.75rem;
+  }
+
+  .cw-modal-header,
+  .cw-modal-body {
+    padding: 1rem;
+  }
+}

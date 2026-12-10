@@ -5,6 +5,7 @@ import com.canelawhite.canela_white_backend.security.JwtAuthFilter;
 import com.canelawhite.canela_white_backend.security.JwtService;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
+import java.util.Arrays;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
@@ -56,9 +57,13 @@ public class SecurityConfig {
 
     @Bean
     public CorsConfigurationSource corsConfigurationSource(
-            @Value("${app.cors.allowed-origin}") String origin) {
+            @Value("${app.cors.allowed-origin:http://localhost:5173}") String origin) {
+        List<String> origins = Arrays.stream(origin.split(","))
+                .map(String::trim)
+                .filter(s -> !s.isEmpty())
+                .toList();
         CorsConfiguration cfg = new CorsConfiguration();
-        cfg.setAllowedOrigins(List.of(origin));
+        cfg.setAllowedOrigins(origins.isEmpty() ? List.of("http://localhost:5173") : origins);
         cfg.setAllowedMethods(List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
         cfg.setAllowedHeaders(List.of("Authorization", "Content-Type"));
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();

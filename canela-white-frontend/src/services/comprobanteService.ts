@@ -15,7 +15,7 @@ export interface ComprobanteCreateRequest {
   formatoSalida: FormatoSalida;
   clienteId?: number | null;
   tipoCliente?: 'PERSONA_NATURAL' | 'CORPORATIVO' | null;
-  tipoDocumento?: 'DNI' | 'RUC' | 'SIN_DOC' | null;
+  tipoDocumento?: 'DNI' | 'RUC' | 'CE' | 'PASAPORTE' | 'SIN_DOC' | null;
   numeroDocumento?: string | null;
   nombreRazonSocial?: string | null;
   direccion?: string | null;

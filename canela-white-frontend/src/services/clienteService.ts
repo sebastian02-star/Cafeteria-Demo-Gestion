@@ -2,6 +2,7 @@ import { api } from './api';
 
 export type TipoCliente = 'PERSONA_NATURAL' | 'CORPORATIVO';
 export type TipoDocumento = 'DNI' | 'RUC' | 'CE' | 'PASAPORTE';
+export type TipoDocumentoCliente = TipoDocumento;
 
 export interface ClienteDTO {
   id: number;

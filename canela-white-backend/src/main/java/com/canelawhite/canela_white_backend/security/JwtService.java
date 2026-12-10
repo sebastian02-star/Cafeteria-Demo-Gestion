@@ -18,8 +18,8 @@ public class JwtService {
     private final SecretKey key;
     private final long expirationMinutes;
 
-    public JwtService(@Value("${app.jwt.secret}") String secret,
-                      @Value("${app.jwt.expiration-minutes}") long expirationMinutes) {
+    public JwtService(@Value("${app.jwt.secret:}") String secret,
+                      @Value("${app.jwt.expiration-minutes:480}") String expirationMinutes) {
         String cleanSecret = secret == null ? "" : secret.trim();
         byte[] keyBytes;
         try {
@@ -31,7 +31,14 @@ public class JwtService {
             keyBytes = Arrays.copyOf(keyBytes, 32);
         }
         this.key = Keys.hmacShaKeyFor(keyBytes);
-        this.expirationMinutes = expirationMinutes;
+
+        long parsedExp = 480L;
+        try {
+            parsedExp = Long.parseLong(expirationMinutes.trim());
+        } catch (Exception ignored) {
+        }
+        this.expirationMinutes = parsedExp;
+        System.out.println("JWT_INIT_OK keyBytes=" + keyBytes.length + " expMin=" + this.expirationMinutes);
     }
 
     public String generar(String username) {
